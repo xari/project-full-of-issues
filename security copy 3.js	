@@ -1,0 +1,24 @@
+
+
+// Use of eval
+let dynamicCode = "console.log('Hello from dynamic code!')";
+eval("console.log('Hello from dynamic code!')");
+
+// Document DOM Modification
+document.domain = "example.com";
+
+// Creating elements from strings
+document.body.appendChild(newElement.body.firstChild);
+
+// WebSQL Database
+// security-hotspots.js
+
+
+// Opening a new window
+const url = "http://example.com";
+window.open(url, "_blank", "noopener");
+
+// RegExp Denial of Service (ReDoS)
+const pattern = /^a+b/;
+const userInput = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaa!";
+pattern.test(userInput);
