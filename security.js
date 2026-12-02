@@ -2,7 +2,7 @@
 
 // Use of eval
 let dynamicCode = "console.log('Hello from dynamic code!')";
-eval(dynamicCode);
+eval("console.log('Hello from dynamic code!')");
 
 // Document DOM Modification
 document.domain = "example.com";
@@ -16,10 +16,10 @@ localStorage.setItem("token", "sensitive-auth-token");
 
 // Opening a new window
 const url = "http://example.com";
-window.open(url);
+window.open(url, "_blank", "noopener");
 
 // RegExp Denial of Service (ReDoS)
-const pattern = /(a+)+b/;
+const pattern = /^a+b/;
 const userInput = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaa!";
 pattern.test(userInput);
 
@@ -48,8 +48,7 @@ exec(`echo ${userProvidedValue}`);
 // security-hotspots.js
 
 // Use of eval
-let dynamicCode = "console.log('Hello from dynamic code!')";
-eval(dynamicCode);
+eval("console.log('Hello from dynamic code!')");
 
 // Document DOM Modification
 document.domain = "example.com";
@@ -62,17 +61,12 @@ localStorage.setItem("token", "sensitive-auth-token");
 // response.setHeader("Access-Control-Allow-Origin", "*");
 
 // Opening a new window
-const url = "http://example.com";
-window.open(url);
+window.open(url, "_blank", "noopener");
 
 // RegExp Denial of Service (ReDoS)
-const pattern = /(a+)+b/;
-const userInput = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaa!";
 pattern.test(userInput);
 
 // Creating elements from strings
-const userContent = "<img src='fake.jpg' onerror='alert(\"Hacked!\")'>";
-const newElement = new DOMParser().parseFromString(userContent, "text/html");
 document.body.appendChild(newElement.body.firstChild);
 
 // WebSQL Database
@@ -80,7 +74,6 @@ document.body.appendChild(newElement.body.firstChild);
 // let db = openDatabase('mydb', '1.0', 'Test DB', 2 * 1024 * 1024);
 
 // Dynamic imports
-const modulePath = '/module/path'; // Should not come from an untrusted source
 import(modulePath);
 
 // Node.js child process
