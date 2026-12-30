@@ -1,0 +1,8 @@
+// security-hotspots.js
+
+// Static output
+console.log('Hello from dynamic code!');
+
+// Document DOM Modification
+document.domain = "example.com";
+document.domain = "example.com";
