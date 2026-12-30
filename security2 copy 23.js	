@@ -1,0 +1,21 @@
+// security-hotspots.js
+
+// Static output
+console.log('Hello from dynamic code!');
+
+// Document DOM Modification
+document.domain = "example.com";
+
+// security-hotspots.js
+
+// Static output
+console.log('Hello from dynamic code!');
+
+// Document DOM Modification
+document.domain = "example.com";
+window.open(url);
+
+// RegExp Denial of Service (ReDoS)
+const pattern = /(?:^|[^a])a+b/;
+const userInput = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaa!";
+pattern.test(userInput);
