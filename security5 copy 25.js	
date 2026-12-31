@@ -1,0 +1,20 @@
+
+const url = "http://example.com";
+window.open(url);
+
+// Creating elements from strings
+const userContent = "<img src='fake.jpg' onerror='alert(\"Hacked!\")'>";
+const newElement = new DOMParser().parseFromString(userContent, "text/html");
+// security-hotspots.js
+
+// Use of eval
+console.log("Hello from dynamic code!");
+
+// Document DOM Modification
+document.domain = "example.com";
+const url = "http://example.com";
+window.open(url);
+
+// Creating elements from strings
+const userContent = "<img src='fake.jpg' onerror='alert(\"Hacked!\")'>";
+const newElement = new DOMParser().parseFromString(userContent, "text/html");
